@@ -1,0 +1,22 @@
+3xPik v2.0.0 PRO (OGŚ) — Offline Studio Komiksowe z Tarczą Bezpieczeństwa
+
+NOWOŚCI I POPRAWKI W WERSJI 3xPik v2.0.0 PRO:
+1. Tarcza Bezpieczeństwa (Ochrona przed wirusem i hakerem — SecurityShield.cs):
+   - Tryb 100% offline bez telemetrii i połączeń sieciowych.
+   - Samokontrola integralności binarnej (SHA-256) uruchamianego pliku 3xPik.exe.
+   - Weryfikacja sygnatur binarnych (Magic Bytes) wczytywanych obrazów — blokuje pliki wykonywalne (EXE/DLL/MZ) podszywające się pod obrazy.
+   - Ochrona przed Path Traversal ('..'), ścieżkami sieciowymi UNC, ukrytymi strumieniami NTFS ADS oraz bombami dekompresji (limit 50 MB / obraz, 25 MB / projekt JSON, MaxDepth = 16).
+   - Przycisk '🛡️' na górnym pasku z pełnym raportem audytu bezpieczeństwa.
+2. Zwijane sekcje (akordeon) w lewym i prawym panelu bocznym — koniec z nadmiernym przewijaniem.
+3. Jakość drukarska 300 DPI + spady i znaczniki cięcia (Crop Marks):
+   - Wybór rozdzielczości eksportu: 150 DPI (Web), 192 DPI (Standard), 300 DPI (Druk).
+   - Opcja '✂️ Znaczniki cięcia i spady (PDF Druk)' dodająca profesjonalne linie cięcia na rogach stron.
+4. Widok Storyboard ('🗂️ Storyboard'):
+   - Podgląd miniatur wszystkich stron zeszytu w jednym oknie z natychmiastowym przejściem do wybranej strony.
+5. Rastry Mangi (Screentones) i Globalna Kolorystyka Strony (LUT):
+   - Nakładki rastrowe (Kropki Mangi, Linie Ukośne, Papier Retro, Siatka) oraz filtry tonacji całej strony (Ciepły Retro, Zimny Noir, Kino Akcji, Sepia).
+6. Eksport do EPUB ('📖 EPUB') oraz pojedynczego kadru ('🖼️ Kadr'):
+   - Standardowy e-book komiksowy .epub (Kindle / tablety) oraz zapis samego zaznaczonego kadru do PNG.
+7. Globalne Cofnij / Ponów dla całej strony (Ctrl+Z / Ctrl+Y + przyciski ↩️ / ↪️).
+8. Zapamiętywanie ustawień między sesjami (motyw, język, DPI, znaczniki cięcia, rozmiar okna w settings.json).
+9. 4 języki interfejsu: PL / EN / DE / FR.
